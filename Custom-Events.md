@@ -7,7 +7,7 @@ You can also send it only to the clients in a certain room by adding `room` and 
 
 ### Args properties
 | Property        | Datatype           | Description  |
-| ------------- |:-------------:| -----:|
+| ------------- |:-------------| -----|
 | `name`    | `string` | defines the name of the argument |
 | `type`     | `string`      |   string defines the type (`int`, `double`, `string`, `boolean`) |
 | `required` | `boolean`     |    defines if this argument is required or optional |
